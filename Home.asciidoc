@@ -1,0 +1,9 @@
+**### Welcome to the API_PROJECT wiki!**
+
+ * In this backend project, it is aimed to make both API and database queries of the e-commerce site. 
+ *  The number of user stories consisting of API queries is 44. 
+ *  The number of user stories generated from database queries is 30. 
+ *  Manual testing of API queries is planned to be done via POSTMAN. 
+ * It is planned to use MySQL 8.0 version database in database related user stories.
+ * In database queries, "code repetition was avoided by starting communication with the database and ending the connection with the database in the hooks class."
+ * At the same time, after database queries are created in the Manage class, @Getter annotation is used to avoid code clutter and to adhere to clean code logic.
